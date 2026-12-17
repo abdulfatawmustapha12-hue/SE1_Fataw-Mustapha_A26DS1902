@@ -1,0 +1,129 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F3F6FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Currency Converter"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#172B4D"
+            android:gravity="center"
+            android:padding="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enter an amount and select your currencies"
+            android:textSize="14sp"
+            android:textColor="#667085"
+            android:gravity="center"
+            android:paddingBottom="20dp"/>
+
+        <EditText
+            android:id="@+id/amountInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter amount"
+            android:inputType="numberDecimal"
+            android:padding="14dp"
+            android:backgroundTint="#2563EB"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="From Currency"
+            android:textStyle="bold"
+            android:textColor="#172B4D"
+            android:paddingTop="16dp"/>
+
+        <Spinner
+            android:id="@+id/fromCurrency"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Target Currency"
+            android:textStyle="bold"
+            android:textColor="#172B4D"
+            android:paddingTop="12dp"/>
+
+        <Spinner
+            android:id="@+id/toCurrency"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"/>
+
+        <Button
+            android:id="@+id/convertButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CONVERT"
+            android:layout_marginTop="20dp"/>
+
+        <Button
+            android:id="@+id/clearButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CLEAR"
+            android:layout_marginTop="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="18dp"
+            android:layout_marginTop="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Conversion Result"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#172B4D"
+                android:paddingBottom="12dp"/>
+
+            <TextView
+                android:id="@+id/targetCurrencyText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Target currency: -"
+                android:textSize="16sp"
+                android:padding="6dp"/>
+
+            <TextView
+                android:id="@+id/exchangeRateText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Exchange rate: -"
+                android:textSize="16sp"
+                android:padding="6dp"/>
+
+            <TextView
+                android:id="@+id/convertedAmountText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Converted amount: -"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#2563EB"
+                android:padding="6dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
